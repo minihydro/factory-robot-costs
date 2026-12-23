@@ -22,6 +22,10 @@ Every result is a formula, so you can change any input and see the effect.
 - A second shift matters more for payback than the country.
 - At Agility's own prices a humanoid costs about €19 an hour if it does a full worker's job. To break even it has to do 38% of a worker's job in Germany and 111% in Poland.
 
+## Second model: SoftBank and ABB Robotics
+
+The folder [softbank-abb-robotics](softbank-abb-robotics) holds the model for the second article in the series, on what SoftBank's deal for ABB Robotics is worth without China.
+
 ## Disagree with an assumption?
 
 Open an issue, or reply to the article. I would like to hear where the numbers are wrong, especially from people who buy, integrate or run robots.
